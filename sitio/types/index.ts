@@ -1,9 +1,18 @@
+export interface ColorCandidato {
+  primary: string
+  light: string
+  medium: string
+  dark: string
+  border: string
+}
+
 export interface Candidato {
   slug: string
   nombre: string
   partido: string
   resumen: string
   archivo: string
+  color?: ColorCandidato
 }
 
 export interface Eje {

@@ -1,6 +1,7 @@
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
 import { getCandidatos, getCandidatoBySlug } from '@/lib/candidatos'
+import { colorStyles } from '@/lib/colores'
 import ejesData from '@/data/ejes.json'
 import posicionesData from '@/data/posiciones.json'
 import type { Metadata } from 'next'
@@ -10,8 +11,7 @@ interface Props {
 }
 
 export async function generateStaticParams() {
-  const candidatos = getCandidatos()
-  return candidatos.map((c) => ({ slug: c.slug }))
+  return getCandidatos().map((c) => ({ slug: c.slug }))
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -29,7 +29,9 @@ export default async function CandidatoPage({ params }: Props) {
   const candidato = getCandidatoBySlug(slug)
   if (!candidato) notFound()
 
-  // Build per-eje summaries from posiciones data
+  const cs = colorStyles(slug)
+  const iniciales = candidato.nombre.split(' ').slice(0, 2).map((n: string) => n[0]).join('')
+
   const ejesConPropuestas = ejesData.map((eje) => {
     const afirmacionesEje = posicionesData.afirmaciones.filter((a) => a.eje === eje.id)
     const posicionesEje = afirmacionesEje.map((a) => {
@@ -42,85 +44,154 @@ export default async function CandidatoPage({ params }: Props) {
   const otrosCandidatos = getCandidatos().filter((c) => c.slug !== slug)
 
   return (
-    <div className="max-w-3xl mx-auto px-4 py-10">
-      {/* Back */}
-      <Link href="/" className="text-sm text-gray-500 hover:text-gray-700 mb-6 inline-block">
-        ← Volver al inicio
-      </Link>
-
-      {/* Header */}
-      <div className="mb-8">
-        <div className="w-16 h-16 rounded-full bg-gray-100 flex items-center justify-center text-2xl font-bold text-gray-400 mb-4">
-          {candidato.nombre
-            .split(' ')
-            .slice(0, 2)
-            .map((n) => n[0])
-            .join('')}
-        </div>
-        <h1 className="text-2xl md:text-3xl font-bold text-gray-900 mb-1">{candidato.nombre}</h1>
-        <p className="text-gray-500 text-sm mb-3">{candidato.partido}</p>
-        <p className="text-gray-700 leading-relaxed">{candidato.resumen}</p>
-      </div>
-
-      {/* Disclaimer */}
-      <div className="bg-blue-50 border border-blue-200 rounded-lg p-3 text-xs text-blue-800 mb-8">
-        Los resúmenes de cada eje temático se basan en las posiciones registradas en el archivo de
-        propuestas del candidato. Toda la información proviene del plan oficial. Si algo no aparece
-        en el plan, se indica como &ldquo;No especificado en el plan&rdquo;.
-      </div>
-
-      {/* Ejes temáticos */}
-      <div className="space-y-8">
-        {ejesConPropuestas.map(({ eje, posiciones }) => (
-          <section key={eje.id} id={eje.id} className="scroll-mt-20">
-            <h2 className="text-lg font-semibold text-gray-900 border-b border-gray-200 pb-2 mb-4">
-              {eje.nombre}
-            </h2>
-            <p className="text-sm text-gray-500 mb-4">{eje.descripcion}</p>
-            <div className="space-y-4">
-              {posiciones.map((p, i) => (
-                <div key={i} className="bg-gray-50 rounded-lg p-4">
-                  <p className="text-xs text-gray-500 mb-1 font-medium uppercase tracking-wide">
-                    Sobre: {p.afirmacion}
-                  </p>
-                  <p className="text-sm text-gray-800 leading-relaxed">{p.cita}</p>
-                  <p className="text-xs text-gray-400 mt-2">Fuente: {p.fuente}</p>
-                </div>
-              ))}
-            </div>
-          </section>
-        ))}
-      </div>
-
-      {/* Navegación a otros candidatos */}
-      <section className="mt-12 pt-8 border-t border-gray-200">
-        <h3 className="text-sm font-semibold text-gray-700 mb-3">Ver otros candidatos</h3>
-        <div className="flex flex-wrap gap-2">
-          {otrosCandidatos.map((c) => (
-            <Link
-              key={c.slug}
-              href={`/candidato/${c.slug}`}
-              className="text-sm px-3 py-1.5 border border-gray-200 rounded-lg text-gray-600 hover:bg-gray-50 transition-colors"
+    <div>
+      {/* Hero con gradiente de color del candidato */}
+      <div className="text-white py-10 px-4" style={cs.header}>
+        <div className="max-w-3xl mx-auto">
+          <Link href="/" className="text-sm opacity-70 hover:opacity-100 mb-6 inline-block">
+            ← Volver al inicio
+          </Link>
+          <div className="flex items-center gap-5">
+            <div
+              className="w-16 h-16 rounded-full flex items-center justify-center text-2xl font-bold shrink-0"
+              style={{ backgroundColor: 'rgba(255,255,255,0.2)', color: '#fff' }}
             >
-              {c.nombre}
+              {iniciales}
+            </div>
+            <div>
+              <h1 className="text-2xl md:text-3xl font-extrabold leading-tight">{candidato.nombre}</h1>
+              <p className="text-sm opacity-80 mt-1">{candidato.partido}</p>
+            </div>
+          </div>
+          <p className="mt-4 opacity-90 text-sm md:text-base leading-relaxed max-w-xl">
+            {candidato.resumen}
+          </p>
+          <div className="mt-5 flex flex-wrap gap-2">
+            <Link
+              href="/comparar"
+              className="text-xs px-4 py-2 rounded-lg font-semibold transition-opacity hover:opacity-80"
+              style={{ backgroundColor: 'rgba(255,255,255,0.2)', color: '#fff' }}
+            >
+              Comparar con otros
             </Link>
+            <Link
+              href="/test"
+              className="text-xs px-4 py-2 rounded-lg font-semibold transition-opacity hover:opacity-80"
+              style={{ backgroundColor: 'rgba(255,255,255,0.2)', color: '#fff' }}
+            >
+              Hacer test de afinidad
+            </Link>
+          </div>
+        </div>
+      </div>
+
+      <div className="max-w-3xl mx-auto px-4 py-10">
+
+        {/* Disclaimer */}
+        <div className="rounded-lg p-3 text-xs mb-8 flex gap-2" style={{ backgroundColor: candidato.color?.light, color: candidato.color?.dark, border: `1px solid ${candidato.color?.border}` }}>
+          <span>ℹ️</span>
+          <span>
+            Los resúmenes por eje se basan en las posiciones del plan oficial del candidato, con citas textuales.
+            Si algo no aparece en el plan, se indica como &ldquo;No especificado&rdquo;.
+          </span>
+        </div>
+
+        {/* Índice de ejes */}
+        <div className="mb-8 flex flex-wrap gap-2">
+          {ejesData.map((eje) => (
+            <a
+              key={eje.id}
+              href={`#${eje.id}`}
+              className="text-xs px-3 py-1.5 rounded-full border font-medium transition-colors hover:opacity-80"
+              style={{ borderColor: candidato.color?.border, color: candidato.color?.primary, backgroundColor: candidato.color?.light }}
+            >
+              {eje.nombre}
+            </a>
           ))}
         </div>
-        <div className="mt-4 flex gap-3">
-          <Link
-            href="/comparar"
-            className="text-sm px-4 py-2 bg-gray-900 text-white rounded-lg hover:bg-gray-700 transition-colors"
-          >
-            Comparar todos los candidatos
-          </Link>
-          <Link
-            href="/test"
-            className="text-sm px-4 py-2 border border-gray-300 text-gray-700 rounded-lg hover:bg-gray-50 transition-colors"
-          >
-            Hacer el test de afinidad
-          </Link>
+
+        {/* Ejes temáticos */}
+        <div className="space-y-10">
+          {ejesConPropuestas.map(({ eje, posiciones }) => (
+            <section key={eje.id} id={eje.id} className="scroll-mt-20">
+              {/* Encabezado de eje con acento de color */}
+              <div
+                className="flex items-center gap-3 border-l-4 pl-3 mb-4"
+                style={{ borderLeftColor: candidato.color?.primary }}
+              >
+                <div>
+                  <h2 className="text-base font-bold text-gray-900">{eje.nombre}</h2>
+                  <p className="text-xs text-gray-500">{eje.descripcion}</p>
+                </div>
+              </div>
+
+              <div className="space-y-3">
+                {posiciones.map((p, i) => {
+                  const esNE = p?.cita?.toLowerCase().startsWith('no especificado')
+                  return (
+                    <div
+                      key={i}
+                      className="rounded-xl p-4"
+                      style={esNE
+                        ? { backgroundColor: '#F9FAFB', border: '1px solid #E5E7EB' }
+                        : { backgroundColor: candidato.color?.light, border: `1px solid ${candidato.color?.border}` }
+                      }
+                    >
+                      {/* Afirmación */}
+                      <p className="text-xs font-semibold uppercase tracking-wide mb-2"
+                        style={{ color: esNE ? '#9CA3AF' : candidato.color?.dark }}>
+                        {p.afirmacion}
+                      </p>
+
+                      {esNE ? (
+                        <p className="text-sm text-gray-400 italic">No especificado en el plan</p>
+                      ) : (
+                        <>
+                          {/* Barra de posición */}
+                          <div className="flex items-center gap-3 mb-3">
+                            <div className="flex-1 h-2 bg-gray-200 rounded-full overflow-hidden">
+                              <div
+                                className="h-full rounded-full transition-all"
+                                style={{ width: `${p.valor ?? 0}%`, backgroundColor: candidato.color?.primary }}
+                              />
+                            </div>
+                            <span className="text-xs font-bold w-12 text-right" style={{ color: candidato.color?.primary }}>
+                              {p.valor}/100
+                            </span>
+                          </div>
+
+                          <p className="text-sm text-gray-700 leading-relaxed">{p.cita}</p>
+                          <p className="text-xs mt-2 font-medium" style={{ color: candidato.color?.primary }}>
+                            {p.fuente}
+                          </p>
+                        </>
+                      )}
+                    </div>
+                  )
+                })}
+              </div>
+            </section>
+          ))}
         </div>
-      </section>
+
+        {/* Navegación a otros candidatos */}
+        <section className="mt-14 pt-8 border-t border-gray-200">
+          <h3 className="text-sm font-semibold text-gray-600 mb-4">Otros candidatos</h3>
+          <div className="flex flex-wrap gap-2">
+            {otrosCandidatos.map((c) => (
+              <Link
+                key={c.slug}
+                href={`/candidato/${c.slug}`}
+                className="text-sm px-4 py-2 rounded-full font-medium transition-colors hover:opacity-80 text-white"
+                style={{ backgroundColor: c.color?.primary }}
+              >
+                {c.nombre.split(' ').slice(0, 2).join(' ')}
+              </Link>
+            ))}
+          </div>
+        </section>
+
+      </div>
     </div>
   )
 }
