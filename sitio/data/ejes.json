@@ -1,0 +1,52 @@
+[
+  {
+    "id": "seguridad",
+    "nombre": "Seguridad y crimen organizado",
+    "descripcion": "Estrategias para reducir la violencia, combatir el crimen organizado, el narcotráfico y recuperar el control territorial del Estado."
+  },
+  {
+    "id": "salud",
+    "nombre": "Salud",
+    "descripcion": "Modelo de aseguramiento, financiación del sistema, acceso a medicamentos y atención primaria."
+  },
+  {
+    "id": "economia",
+    "nombre": "Economía y empleo",
+    "descripcion": "Política fiscal, carga tributaria, metas de crecimiento, inversión privada e informalidad laboral."
+  },
+  {
+    "id": "educacion",
+    "nombre": "Educación",
+    "descripcion": "Calidad y cobertura educativa, énfasis en tecnología y habilidades del siglo XXI, acceso a educación superior."
+  },
+  {
+    "id": "energia",
+    "nombre": "Energía y medio ambiente",
+    "descripcion": "Política energética, explotación de hidrocarburos, transición a renovables y protección de ecosistemas."
+  },
+  {
+    "id": "anticorrupcion",
+    "nombre": "Anticorrupción e instituciones",
+    "descripcion": "Mecanismos para prevenir y sancionar la corrupción, transparencia en la contratación pública y reforma institucional."
+  },
+  {
+    "id": "campo",
+    "nombre": "Campo y desarrollo rural",
+    "descripcion": "Política agraria, acceso a tierras, crédito rural, vías terciarias y condiciones de vida en el campo."
+  },
+  {
+    "id": "social",
+    "nombre": "Política social y cuidado",
+    "descripcion": "Sistema de cuidado, reducción de pobreza, subsidios, protección social y atención a poblaciones vulnerables."
+  },
+  {
+    "id": "exterior",
+    "nombre": "Política exterior y narcotráfico",
+    "descripcion": "Relaciones internacionales, postura frente a regímenes autoritarios y enfoque frente al narcotráfico."
+  },
+  {
+    "id": "genero",
+    "nombre": "Mujer y género",
+    "descripcion": "Políticas para reducir la brecha de género, autonomía económica de las mujeres y vida libre de violencias."
+  }
+]

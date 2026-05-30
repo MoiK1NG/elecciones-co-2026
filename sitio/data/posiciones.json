@@ -1,0 +1,452 @@
+{
+  "afirmaciones": [
+    {
+      "id": "neg-grupos-armados",
+      "eje": "seguridad",
+      "texto": "El Estado debe negociar con grupos armados ilegales para reducir la violencia.",
+      "posiciones": {
+        "ivan-cepeda": {
+          "valor": 85,
+          "cita": "\"Paz con justicia, no solamente judicial, sino con justicia social.\" Propone profundizar el proceso de cambio y el diálogo como camino.",
+          "fuente": "Sección «Unidad y Victoria»"
+        },
+        "abelardo-de-la-espriella": {
+          "valor": 5,
+          "cita": "\"¡CON LOS CRIMINALES NO HABRÁ NEGOCIACIÓN! La Paz Total de Petro no es paz fracasada sino traición a la Patria.\"",
+          "fuente": "Propuesta 3 — Seguridad"
+        },
+        "sergio-fajardo": {
+          "valor": 25,
+          "cita": "\"Cumplirle a las víctimas: garantizar la reparación integral y el cumplimiento efectivo de los acuerdos de paz.\" Solo reconoce el Acuerdo FARC; el crimen organizado debe ser sometido, no negociado.",
+          "fuente": "Capítulo I, Seguridad"
+        },
+        "claudia-lopez": {
+          "valor": 30,
+          "cita": "\"Desde el 2016, independientemente de su nombre, solo quedan organizaciones criminales transnacionales… Insistir en tratamiento político y mesas de paz a esas organizaciones solo produce su crecimiento.\"",
+          "fuente": "Eje 1, p. 10"
+        },
+        "paloma-valencia": {
+          "valor": 10,
+          "cita": "\"Cero impunidades: el que la hace, la paga.\" Propone justicia especializada y sometimiento, no negociación con estructuras criminales.",
+          "fuente": "Punto 8"
+        }
+      }
+    },
+    {
+      "id": "fumigacion-coca",
+      "eje": "seguridad",
+      "texto": "Se debe retomar la fumigación aérea de cultivos de coca como herramienta antinarcóticos.",
+      "posiciones": {
+        "ivan-cepeda": {
+          "valor": 5,
+          "cita": "\"El prohibicionismo está agotado como modelo para encarar este mal. La discusión sobre la desregulación, la transformación productiva de nuestros territorios rurales y la cooperación internacional para reemplazar las economías ilícitas son el camino.\"",
+          "fuente": "Sección «Por una política exterior de paz»"
+        },
+        "abelardo-de-la-espriella": {
+          "valor": 90,
+          "cita": "\"Destruir las 330.000 hectáreas de coca y valerse de todas las herramientas que nos permite la ley y la tecnología con la fumigación aérea, la erradicación manual…\"",
+          "fuente": "Propuesta 3 — Seguridad"
+        },
+        "sergio-fajardo": {
+          "valor": 50,
+          "cita": "No especificado en el plan. Propone combatir el narcotráfico y las economías ilícitas mediante inteligencia financiera y cooperación internacional, sin pronunciarse sobre fumigación aérea.",
+          "fuente": "Capítulo I, Seguridad"
+        },
+        "claudia-lopez": {
+          "valor": 50,
+          "cita": "No especificado en el plan. Propone controlar el narcotráfico como economía criminal, sin pronunciarse sobre fumigación aérea.",
+          "fuente": "Eje 1"
+        },
+        "paloma-valencia": {
+          "valor": 80,
+          "cita": "\"En las zonas donde hay cultivos ilícitos industriales, reactivaremos la fumigación sin afectar la salud ni los ecosistemas.\"",
+          "fuente": "Punto 7a"
+        }
+      }
+    },
+    {
+      "id": "modelo-salud-mixto",
+      "eje": "salud",
+      "texto": "El sistema de salud debe mantenerse como modelo mixto (EPS/gestoras + red pública), sin avanzar hacia un modelo público unificado.",
+      "posiciones": {
+        "ivan-cepeda": {
+          "valor": 20,
+          "cita": "No especificado explícitamente en el plan. Propone continuar y profundizar las reformas del gobierno Petro, que buscó transformar estructuralmente el sistema de salud.",
+          "fuente": "Introducción y discursos programáticos"
+        },
+        "abelardo-de-la-espriella": {
+          "valor": 80,
+          "cita": "\"Hacer más eficientes a las EPS desde lo administrativo con topes máximos a costos de administración.\" Propone preservar y mejorar el modelo existente.",
+          "fuente": "Propuesta 5 — Salud"
+        },
+        "sergio-fajardo": {
+          "valor": 70,
+          "cita": "\"Proponemos fortalecer lo que funciona, corregir lo que ha fallado y avanzar hacia un sistema centrado en las personas, sostenible, transparente y basado en evidencia.\"",
+          "fuente": "Capítulo I, Salud"
+        },
+        "claudia-lopez": {
+          "valor": 75,
+          "cita": "\"Este sistema será mixto, con gestoras y prestadoras, pero con límites y controles a la integración vertical y con regencia y auditoría pública rigurosa.\"",
+          "fuente": "Eje 2, Salud, p. 17"
+        },
+        "paloma-valencia": {
+          "valor": 85,
+          "cita": "\"Recuperaremos el sistema mixto y solidario de salud para que entidades públicas y privadas puedan participar en el mejoramiento de la calidad y el servicio a los pacientes.\"",
+          "fuente": "Punto 21"
+        }
+      }
+    },
+    {
+      "id": "reduccion-estado-impuestos",
+      "eje": "economia",
+      "texto": "Se debe reducir el tamaño del Estado y la carga tributaria empresarial para impulsar el crecimiento económico.",
+      "posiciones": {
+        "ivan-cepeda": {
+          "valor": 15,
+          "cita": "\"Queremos transformaciones estructurales del modelo económico […] nuestro segundo gobierno hará lo necesario para avanzar al máximo en un modelo económico productivo, de equidad social y de protección de nuestra riqueza natural.\" Apoya la expansión de la protección social.",
+          "fuente": "Sección «Unidad y Victoria», p. 51"
+        },
+        "abelardo-de-la-espriella": {
+          "valor": 90,
+          "cita": "\"Consolidar un 'programa de ajuste fiscal' que reduzca el tamaño del Estado hasta en una cuarta parte.\" / \"Reducir la carga tributaria, reducir los costos de energía y crear una 'Gran Revolución de DesRegulación'.\"",
+          "fuente": "Propuesta 6 — Economía"
+        },
+        "sergio-fajardo": {
+          "valor": 50,
+          "cita": "\"Ajustar las finanzas no significa frenar el desarrollo, significa gastar mejor, eliminar despilfarros, combatir la evasión y fortalecer la economía productiva para aumentar los ingresos del Estado, sin ahogar al sector privado.\"",
+          "fuente": "Capítulo I, Finanzas Públicas"
+        },
+        "claudia-lopez": {
+          "valor": 45,
+          "cita": "\"Crear reglas predecibles de impuestos: la tasa de tributación empresarial de renta bajará 2 puntos por cada punto adicional de crecimiento del PIB.\" Condiciona la reducción de impuestos a resultados macroeconómicos.",
+          "fuente": "Eje 1, p. 14"
+        },
+        "paloma-valencia": {
+          "valor": 85,
+          "cita": "\"Los impuestos no ahogarán a la economía: reduciremos las tarifas del impuesto de renta empresarial, eliminaremos el impuesto al patrimonio y reduciremos el impuesto predial.\"",
+          "fuente": "Punto 39"
+        }
+      }
+    },
+    {
+      "id": "meta-crecimiento",
+      "eje": "economia",
+      "texto": "El crecimiento económico debe alcanzar el 5-7 % anual con la inversión privada como motor principal.",
+      "posiciones": {
+        "ivan-cepeda": {
+          "valor": 40,
+          "cita": "\"Nuestro segundo gobierno hará lo necesario para avanzar al máximo en un modelo económico productivo.\" No fija metas numéricas de crecimiento en el plan.",
+          "fuente": "Sección «Unidad y Victoria»"
+        },
+        "abelardo-de-la-espriella": {
+          "valor": 90,
+          "cita": "\"No nos resignamos al mediocre crecimiento del 3% anual de los de siempre y creceremos al 7% tal como lo hicieron Corea del Sur y Singapur.\"",
+          "fuente": "Propuesta 6 — Economía"
+        },
+        "sergio-fajardo": {
+          "valor": 60,
+          "cita": "\"Un país con finanzas públicas sanas tiene menores tasas de interés, mayor inversión y más capacidad para financiar salud, educación, seguridad e infraestructura.\" Prioriza primero estabilizar antes de fijar metas.",
+          "fuente": "Capítulo I, Finanzas Públicas"
+        },
+        "claudia-lopez": {
+          "valor": 65,
+          "cita": "\"Con la dinámica actual, el país tardaría 350 años en duplicar su productividad, necesitamos hacerlo en 20 años.\" Propone desarrollo regional descentralizado con alianzas público-privadas.",
+          "fuente": "Eje 3, p. 23"
+        },
+        "paloma-valencia": {
+          "valor": 80,
+          "cita": "\"Creceremos a una tasa del 5 % del PIB cada año, donde la productividad de los sectores de infraestructura y minero-energético recuperará, por lo menos, los niveles de 2019.\"",
+          "fuente": "Punto 36"
+        }
+      }
+    },
+    {
+      "id": "tecnologia-educacion",
+      "eje": "educacion",
+      "texto": "La educación debe priorizar habilidades tecnológicas (IA, digitalización, STEM) orientadas al mercado laboral.",
+      "posiciones": {
+        "ivan-cepeda": {
+          "valor": 55,
+          "cita": "\"La primera de esas reformas en ese campo: la de la educación en todos sus niveles, con calidad y de amplio espectro.\" El plan no detalla el énfasis tecnológico.",
+          "fuente": "Sección «Encuentro en Barranquilla»"
+        },
+        "abelardo-de-la-espriella": {
+          "valor": 85,
+          "cita": "\"Crear programas de ciclos cortos en tecnologías de cuarta revolución industrial (AI, computación cuántica, robótica, etc.), bilingüismo, servicios y economía del cuidado, para formar a jóvenes productivos.\"",
+          "fuente": "Propuesta 9 — Educación"
+        },
+        "sergio-fajardo": {
+          "valor": 75,
+          "cita": "\"Haremos de la enseñanza de las matemáticas un proyecto nacional.\" / \"Instituto Nacional de Inteligencia Artificial y Ciencia de Datos.\" Combina enfoque tecnológico con pensamiento crítico y artes.",
+          "fuente": "Capítulo II, Educación y CTI"
+        },
+        "claudia-lopez": {
+          "valor": 65,
+          "cita": "\"Impulsar una renovación curricular participativa que integre competencias del siglo XXI, fortalecer el rol docente con pedagogías innovadoras.\"",
+          "fuente": "Eje 2, Educación y Trabajo"
+        },
+        "paloma-valencia": {
+          "valor": 80,
+          "cita": "\"1 millón de jóvenes formados en inteligencia artificial y habilidades digitales con cursos gratuitos e internet incluido, para trabajar con empresas internacionales desde cualquier municipio.\"",
+          "fuente": "Punto 60"
+        }
+      }
+    },
+    {
+      "id": "explotacion-fosiles",
+      "eje": "energia",
+      "texto": "Colombia debe continuar o ampliar la exploración y explotación de petróleo, gas y carbón (incluido fracking) para garantizar la seguridad energética.",
+      "posiciones": {
+        "ivan-cepeda": {
+          "valor": 10,
+          "cita": "Propone profundizar \"la sustitución real de la matriz energética\" como logro del gobierno actual, avanzando hacia un modelo productivo distinto.",
+          "fuente": "Sección «Unidad y Victoria», p. 51"
+        },
+        "abelardo-de-la-espriella": {
+          "valor": 90,
+          "cita": "\"Recuperar la exploración y la producción de petróleo y gas con seguridad jurídica y criterio técnico.\" / \"Tratar el gas como asunto estratégico acelerando campos descubiertos.\"",
+          "fuente": "Propuesta 8 — Política Minero-Energética"
+        },
+        "sergio-fajardo": {
+          "valor": 55,
+          "cita": "\"Los pilotos de fracking podrán desarrollarse bajo estrictas evaluaciones técnicas y ambientales independientes.\" Impulsa renovables como base, pero mantiene el gas como combustible de transición.",
+          "fuente": "Capítulo I, Energía"
+        },
+        "claudia-lopez": {
+          "valor": 55,
+          "cita": "\"Es fundamental para el país retomar la exploración de hidrocarburos y realizar pilotos de fracking bajo evidencia científica y riguroso licenciamiento ambiental para asegurar precios bajos.\"",
+          "fuente": "Eje 3, p. 30"
+        },
+        "paloma-valencia": {
+          "valor": 90,
+          "cita": "\"Reactivaremos la explotación de combustibles fósiles e impulsaremos el fracking.\" / \"Producción de petróleo de 1 millón de barriles por día.\"",
+          "fuente": "Punto 26"
+        }
+      }
+    },
+    {
+      "id": "proteccion-amazonia",
+      "eje": "energia",
+      "texto": "La protección de la Amazonía y los ecosistemas estratégicos debe restringir el desarrollo minero-energético en esas zonas.",
+      "posiciones": {
+        "ivan-cepeda": {
+          "valor": 90,
+          "cita": "\"Somos la fuerza de la vida y de la naturaleza.\" Propone bonos de carbono y Pagos por Servicios Ambientales para la Amazonía, y apoya a las comunidades indígenas como guardianas del ecosistema.",
+          "fuente": "Apuestas Regionales — Amazonía"
+        },
+        "abelardo-de-la-espriella": {
+          "valor": 45,
+          "cita": "\"Diferenciar con claridad entre minería legal y minería criminal, respaldando la inversión formal.\" Propone explorar la altillanura y nuevas zonas productivas.",
+          "fuente": "Propuesta 8 — Política Minero-Energética"
+        },
+        "sergio-fajardo": {
+          "valor": 70,
+          "cita": "\"Protección de la Amazonía, los parques naturales y todas las reservas naturales de conservación y protección.\" Propone pilotos de fracking solo con evaluaciones ambientales estrictas.",
+          "fuente": "Capítulo II, Medio Ambiente"
+        },
+        "claudia-lopez": {
+          "valor": 75,
+          "cita": "\"Protección de la Amazonía, los parques naturales y todas las reservas naturales de conservación y protección y en el resto del territorio una visión productiva y sostenible.\"",
+          "fuente": "Eje 3, p. 27"
+        },
+        "paloma-valencia": {
+          "valor": 60,
+          "cita": "\"Restauraremos 1 millón de hectáreas, frenaremos la deforestación.\" / \"Sacaremos las economías criminales de la naturaleza.\" Pero también impulsa explotación de recursos en zonas distintas.",
+          "fuente": "Punto 99"
+        }
+      }
+    },
+    {
+      "id": "contratacion-blockchain",
+      "eje": "anticorrupcion",
+      "texto": "La contratación pública debe ser rastreable en tiempo real mediante tecnología (blockchain, datos abiertos).",
+      "posiciones": {
+        "ivan-cepeda": {
+          "valor": 75,
+          "cita": "\"Transparencia total y resultados verificables.\" Propone un Sistema Nacional contra la Macrocorrupción con participación ciudadana activa.",
+          "fuente": "Primera Propuesta — Sistema Nacional contra la Macrocorrupción"
+        },
+        "abelardo-de-la-espriella": {
+          "valor": 90,
+          "cita": "\"A 2030 todos los procesos de contratación pública se llevarán a cabo a través de blockchain para que la información introducida no pueda ser modificada por nadie.\"",
+          "fuente": "Propuesta 4 — Anticorrupción"
+        },
+        "sergio-fajardo": {
+          "valor": 80,
+          "cita": "\"Abriremos el presupuesto al escrutinio ciudadano integrando plataformas de gasto, contratación y ejecución presupuestal en sistemas de datos abiertos.\"",
+          "fuente": "Capítulo I, Anticorrupción"
+        },
+        "claudia-lopez": {
+          "valor": 80,
+          "cita": "\"La contratación pública será transparente, competitiva y vigilada, con sanciones ejemplares para corruptos, y con recuperación efectiva de los recursos.\"",
+          "fuente": "Eje 1, Anticorrupción, p. 15"
+        },
+        "paloma-valencia": {
+          "valor": 85,
+          "cita": "\"Llevaremos la contratación pública a un nuevo nivel de transparencia y control en tiempo real. Cada etapa del proceso será visible, trazable y abierta al escrutinio ciudadano (blockchain).\"",
+          "fuente": "Punto 52"
+        }
+      }
+    },
+    {
+      "id": "reforma-agraria",
+      "eje": "campo",
+      "texto": "La reforma agraria y la redistribución de tierras deben ser una prioridad del gobierno para el sector rural.",
+      "posiciones": {
+        "ivan-cepeda": {
+          "valor": 90,
+          "cita": "\"Vamos con la Revolución Agraria.\" / \"De la reforma agraria a la revolución agraria con la organización y movilización del campesinado.\"",
+          "fuente": "Tabla de contenido y discurso «Vamos con la Revolución Agraria»"
+        },
+        "abelardo-de-la-espriella": {
+          "valor": 25,
+          "cita": "\"Acabar la falsa reforma agraria y volver propietario al campesino.\" Propone titulación de predios existentes y expansión de la frontera agrícola, no redistribución forzada.",
+          "fuente": "Propuesta 11 — El Campo"
+        },
+        "sergio-fajardo": {
+          "valor": 50,
+          "cita": "\"Agricultura y Desarrollo Rural: Sembrar Progreso, Cosechar Riqueza.\" Apoya al campesinado y el desarrollo rural, sin proponer reforma agraria redistributiva como eje central.",
+          "fuente": "Capítulo II, Agricultura y Desarrollo Rural"
+        },
+        "claudia-lopez": {
+          "valor": 55,
+          "cita": "Propone desarrollo regional productivo y crédito rural. No enfatiza reforma agraria redistributiva; sí la formalización de tierras.",
+          "fuente": "Eje 3 — Desarrollo Regional"
+        },
+        "paloma-valencia": {
+          "valor": 50,
+          "cita": "\"3 millones de hectáreas formalizadas para que nuestros campesinos puedan aprovechar mejor sus tierras.\" Énfasis en formalización y crédito, no en redistribución.",
+          "fuente": "Punto 83"
+        }
+      }
+    },
+    {
+      "id": "sistema-cuidado",
+      "eje": "social",
+      "texto": "El Estado debe crear e institucionalizar un Sistema Nacional de Cuidado que libere a las mujeres del trabajo doméstico no remunerado.",
+      "posiciones": {
+        "ivan-cepeda": {
+          "valor": 70,
+          "cita": "\"El protagonismo de las mujeres en las tres revoluciones.\" Apoya continuar las reformas sociales del período Petro, que incluyó el inicio del sistema de cuidado.",
+          "fuente": "Tabla de contenido — programa"
+        },
+        "abelardo-de-la-espriella": {
+          "valor": 40,
+          "cita": "\"Crear una política profesional y monetizar la economía del cuidado.\" / \"Subsidiar a los cuidadores más vulnerables.\" No propone un sistema institucional unificado.",
+          "fuente": "Propuesta 10 — Mujeres"
+        },
+        "sergio-fajardo": {
+          "valor": 60,
+          "cita": "\"El cuidado debe ser un derecho social garantizado institucionalmente y no a través de la sobrecarga de cuidado no remunerado en las mujeres.\"",
+          "fuente": "Capítulo III, Cuidado y Protección Social"
+        },
+        "claudia-lopez": {
+          "valor": 90,
+          "cita": "\"Crear y operar el Sistema Nacional de Cuidado y Protección Social a nivel municipal: con corresponsabilidad entre el Estado, el sector privado y la comunidad.\"",
+          "fuente": "Eje 2, Cuidado y Protección Social, p. 18"
+        },
+        "paloma-valencia": {
+          "valor": 65,
+          "cita": "\"Mejoramiento del sistema de cuidado infantil: 10 centros en ZOMAC, 100 unidades mejoradas.\" / \"50.000 cuidadoras tituladas.\"",
+          "fuente": "Punto 67-68"
+        }
+      }
+    },
+    {
+      "id": "paradigma-drogas",
+      "eje": "exterior",
+      "texto": "Colombia debe promover una reforma del régimen internacional antidroga y superar el enfoque prohibicionista.",
+      "posiciones": {
+        "ivan-cepeda": {
+          "valor": 90,
+          "cita": "\"El prohibicionismo está agotado como modelo para encarar este mal. […] Colombia debe seguir promoviendo el debate internacional sobre el necesario cambio de paradigma en la política mundial sobre las drogas.\"",
+          "fuente": "Sección «Por una política exterior de paz»"
+        },
+        "abelardo-de-la-espriella": {
+          "valor": 5,
+          "cita": "Propone fumigación aérea, extradición y destrucción de cultivos. Enfoque punitivo integral sin mención de revisión del paradigma prohibicionista.",
+          "fuente": "Propuesta 3 — Seguridad"
+        },
+        "sergio-fajardo": {
+          "valor": 35,
+          "cita": "No especificado explícitamente. Propone cooperación internacional para perseguir el crimen organizado y el lavado de activos, sin pronunciarse sobre el paradigma prohibicionista.",
+          "fuente": "Capítulo I, Política Exterior"
+        },
+        "claudia-lopez": {
+          "valor": 60,
+          "cita": "\"Apoyaremos la desclasificación del cannabis y la hoja de coca, y fortaleceremos la cooperación internacional para la persecución del crimen organizado y el lavado de activos transnacional.\"",
+          "fuente": "Eje 1, Política Exterior, p. 13"
+        },
+        "paloma-valencia": {
+          "valor": 10,
+          "cita": "\"Solicitaremos la integración de Colombia en el Escudo de las Américas para combatir el narcotráfico.\" / \"Retomaremos una cooperación profunda basada en el éxito del Plan Colombia.\"",
+          "fuente": "Punto 43"
+        }
+      }
+    },
+    {
+      "id": "rechazo-autoritarismos",
+      "eje": "exterior",
+      "texto": "Colombia debe adoptar una postura explícita de rechazo a los regímenes autoritarios en la región (Venezuela, Nicaragua, Cuba).",
+      "posiciones": {
+        "ivan-cepeda": {
+          "valor": 15,
+          "cita": "Propone una \"política exterior autónoma e integracionista\", sin mencionar rechazo a Venezuela o Cuba. Critica la injerencia de potencias externas en América Latina.",
+          "fuente": "Sección «Por una política exterior de paz»"
+        },
+        "abelardo-de-la-espriella": {
+          "valor": 90,
+          "cita": "\"Rechazo al autoritarismo.\" Propone defender la democracia y la Constitución como ejes de su gobierno.",
+          "fuente": "Propuesta 1 y 2"
+        },
+        "sergio-fajardo": {
+          "valor": 60,
+          "cita": "\"Con Venezuela mantendremos una política de pragmatismo democrático: cero complicidades con el régimen, pero canales diplomáticos abiertos para poner en marcha una política integral de fronteras y promover la transición democrática.\"",
+          "fuente": "Capítulo I, Política Exterior"
+        },
+        "claudia-lopez": {
+          "valor": 75,
+          "cita": "\"Colombia acompañará los esfuerzos para restablecer la democracia y la libertad en Venezuela.\"",
+          "fuente": "Eje 1, p. 12"
+        },
+        "paloma-valencia": {
+          "valor": 85,
+          "cita": "\"Firmeza democrática regional: adoptaremos una postura clara de rechazo a las dictaduras y regímenes autocráticos; buscaremos ser un aliado fundamental en la reconstrucción de Venezuela.\"",
+          "fuente": "Punto 46"
+        }
+      }
+    },
+    {
+      "id": "autonomia-economica-mujeres",
+      "eje": "genero",
+      "texto": "El Estado debe implementar políticas activas para cerrar la brecha de género en empleo, crédito y representación.",
+      "posiciones": {
+        "ivan-cepeda": {
+          "valor": 80,
+          "cita": "\"Buscaré una mayor participación de los movimientos sociales, de las mujeres y de los jóvenes.\" / \"Políticas públicas verdaderamente de género, para lograr la total paridad e igualdad de derechos.\"",
+          "fuente": "Sección «Unidad y Victoria»"
+        },
+        "abelardo-de-la-espriella": {
+          "valor": 70,
+          "cita": "\"Fondo de $500.000 millones para autonomía económica.\" / \"Formalizar 200.000 emprendimientos femeninos.\" / \"Formar al menos 150.000 mujeres en áreas de economía digital.\"",
+          "fuente": "Propuesta 10 — Mujeres"
+        },
+        "sergio-fajardo": {
+          "valor": 75,
+          "cita": "\"Mujeres y jóvenes en el centro del crecimiento empresarial: trabajaremos para que al menos el 50% de las empresas apoyadas estén lideradas por mujeres.\"",
+          "fuente": "Capítulo II, Emprendimiento"
+        },
+        "claudia-lopez": {
+          "valor": 85,
+          "cita": "\"Autonomía económica: impulsar la autonomía económica de las mujeres, ampliando su acceso a empleo, crédito y oportunidades en sectores estratégicos.\"",
+          "fuente": "Eje 2, Mujeres"
+        },
+        "paloma-valencia": {
+          "valor": 70,
+          "cita": "\"Autonomía económica para la eliminación de la violencia: 100.000 mujeres con acceso a crédito.\" / \"La gran mayoría de los títulos estarán a nombre de las mujeres.\"",
+          "fuente": "Puntos 71, 92"
+        }
+      }
+    }
+  ]
+}
