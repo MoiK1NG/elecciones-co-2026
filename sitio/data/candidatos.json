@@ -4,34 +4,69 @@
     "nombre": "Iván Cepeda Castro",
     "partido": "Pacto Histórico",
     "resumen": "Propone una segunda etapa del cambio social con revolución ética, agraria y democrática, énfasis en víctimas, paz y transformación estructural.",
-    "archivo": "PROPUESTAS IVAN CEPEDA.md"
+    "archivo": "PROPUESTAS IVAN CEPEDA.md",
+    "color": {
+      "primary": "#C53030",
+      "light":   "#FFF5F5",
+      "medium":  "#FC8181",
+      "dark":    "#9B2C2C",
+      "border":  "#FEB2B2"
+    }
   },
   {
     "slug": "abelardo-de-la-espriella",
     "nombre": "Abelardo De La Espriella",
     "partido": "No especificado en el plan",
     "resumen": "Plantea salvar la Patria Milagro con 13 propuestas centradas en seguridad dura, ajuste fiscal, reducción del Estado y prosperidad económica.",
-    "archivo": "PROPUESTAS ABELARDO DE LA ESPRIELLA.md"
+    "archivo": "PROPUESTAS ABELARDO DE LA ESPRIELLA.md",
+    "color": {
+      "primary": "#2B6CB0",
+      "light":   "#EBF8FF",
+      "medium":  "#63B3ED",
+      "dark":    "#1A365D",
+      "border":  "#BEE3F8"
+    }
   },
   {
     "slug": "sergio-fajardo",
     "nombre": "Sergio Fajardo Valderrama",
     "partido": "No especificado en el plan",
     "resumen": "Organiza su programa en Crisis, Esperanza y Dignidad: recuperar el orden, impulsar educación y ciencia, y garantizar derechos sociales.",
-    "archivo": "PROPUESTAS SERGIO FAJARDO.md"
+    "archivo": "PROPUESTAS SERGIO FAJARDO.md",
+    "color": {
+      "primary": "#276749",
+      "light":   "#F0FFF4",
+      "medium":  "#68D391",
+      "dark":    "#1C4532",
+      "border":  "#9AE6B4"
+    }
   },
   {
     "slug": "claudia-lopez",
     "nombre": "Claudia López",
     "partido": "No especificado en el plan",
     "resumen": "Propone tres acuerdos: poner la casa en orden, cuidar a la gente y desarrollar las regiones con descentralización y sin corrupción.",
-    "archivo": "PROPUESTAS CLAUDIA LOPEZ.md"
+    "archivo": "PROPUESTAS CLAUDIA LOPEZ.md",
+    "color": {
+      "primary": "#6B46C1",
+      "light":   "#FAF5FF",
+      "medium":  "#B794F4",
+      "dark":    "#44337A",
+      "border":  "#D6BCFA"
+    }
   },
   {
     "slug": "paloma-valencia",
     "nombre": "Paloma Valencia",
     "partido": "Centro Democrático",
     "resumen": "Presenta 111 puntos organizados en desactivar cinco bombas urgentes (seguridad, salud, energía, confianza, corrupción) y transformar Colombia.",
-    "archivo": "PROPUESTAS PALOMA VALENCIA.md"
+    "archivo": "PROPUESTAS PALOMA VALENCIA.md",
+    "color": {
+      "primary": "#C05621",
+      "light":   "#FFFAF0",
+      "medium":  "#F6AD55",
+      "dark":    "#7B341E",
+      "border":  "#FBD38D"
+    }
   }
 ]
